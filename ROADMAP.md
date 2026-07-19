@@ -81,8 +81,6 @@ natural element (e.g. Aeolian = fire). You fight by identifying what you hear:
 
 ## Known cruft / cleanup
 
-- Early learning-experiment files (`low_level.*`, `node_2d.*`, `sub_rect.*`) — safe to
-  delete.
 - `type: "scale"` in the challenge record should be renamed `"degree"`.
 - The drone-offset→multiplier `if/else` collapses to `2 ** (offset / 12.0)` (handles
   negatives directly); duplicated in two spots.
