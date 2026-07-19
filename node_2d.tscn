@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://30mdwkkdwunp"]
+
+[ext_resource type="Script" uid="uid://cqmi8a82mfbsa" path="res://node_2d.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bficg33xjhr1s" path="res://icon.svg" id="2_epypp"]
+[ext_resource type="AudioStream" uid="uid://dsk71goeml3di" path="res://game/audio/sample-3s.wav" id="3_epypp"]
+
+[sub_resource type="GDScript" id="GDScript_0hol4"]
+script/source = "extends Sprite2D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	print()
+"
+
+[node name="Node2D" type="Node2D" unique_id=1716339672]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1488641795]
+texture = ExtResource("2_epypp")
+script = SubResource("GDScript_0hol4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=229715752]
+stream = ExtResource("3_epypp")

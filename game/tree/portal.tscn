@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dx2tck623krih"]
+
+[ext_resource type="Script" uid="uid://b46shewcagvxn" path="res://game/tree/portal.gd" id="1_byqtx"]
+[ext_resource type="Texture2D" uid="uid://dprnfb548u88m" path="res://Gemini_Generated_Image_eh7uvfeh7uvfeh7u-removebg-preview.png" id="2_tfv3f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mp81g"]
+size = Vector2(41, 59)
+
+[node name="Portal" type="Area2D" unique_id=282933607]
+script = ExtResource("1_byqtx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1887463923]
+position = Vector2(-0.5, -4.5)
+shape = SubResource("RectangleShape2D_mp81g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1181967734]
+position = Vector2(-1.9073486e-06, -0.9999924)
+scale = Vector2(0.24131942, 0.25590476)
+texture = ExtResource("2_tfv3f")

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cj0hfwo75eqbs"]
+
+[ext_resource type="Script" uid="uid://yfx15jqngmu0" path="res://worlds/ionian/world.gd" id="1_a033f"]
+[ext_resource type="PackedScene" uid="uid://bfxsoncq0hdaj" path="res://game/characters/player.tscn" id="3_4xdmv"]
+[ext_resource type="PackedScene" uid="uid://bjpi0nise4e1l" path="res://game/characters/enemy.tscn" id="4_lyxxv"]
+[ext_resource type="PackedScene" uid="uid://dx2tck623krih" path="res://game/tree/portal.tscn" id="5_04s3a"]
+[ext_resource type="PackedScene" uid="uid://budys1ynbol8t" path="res://game/audio/tone_guesser.tscn" id="5_vuua3"]
+[ext_resource type="PackedScene" uid="uid://c8x2cdjdgsvlo" path="res://worlds/dorian/drone.tscn" id="6_4h2iu"]
+
+[node name="World" type="Node2D" unique_id=507926499]
+script = ExtResource("1_a033f")
+
+[node name="Player" parent="." unique_id=1075358335 instance=ExtResource("3_4xdmv")]
+position = Vector2(65, 318)
+
+[node name="Enemy" parent="." unique_id=2074598815 instance=ExtResource("4_lyxxv")]
+position = Vector2(647, 335)
+
+[node name="ToneGuesser" parent="." unique_id=727518146 instance=ExtResource("5_vuua3")]
+
+[node name="Portal" parent="." unique_id=282933607 instance=ExtResource("5_04s3a")]
+position = Vector2(19, 40)
+target_scene = "uid://bipdpla5f7udd"
+
+[node name="Drone" parent="." unique_id=109578983 instance=ExtResource("6_4h2iu")]
+root_offset = -7

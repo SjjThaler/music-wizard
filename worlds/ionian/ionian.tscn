@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bipdpla5f7udd"]
+
+[ext_resource type="Script" uid="uid://yfx15jqngmu0" path="res://worlds/ionian/world.gd" id="1_s2lgw"]
+[ext_resource type="Texture2D" uid="uid://bficg33xjhr1s" path="res://icon.svg" id="2_btk2r"]
+[ext_resource type="PackedScene" uid="uid://bfxsoncq0hdaj" path="res://game/characters/player.tscn" id="3_e55yy"]
+[ext_resource type="PackedScene" uid="uid://bjpi0nise4e1l" path="res://game/characters/enemy.tscn" id="4_3thcu"]
+[ext_resource type="PackedScene" uid="uid://budys1ynbol8t" path="res://game/audio/tone_guesser.tscn" id="5_ekqm1"]
+[ext_resource type="PackedScene" uid="uid://dx2tck623krih" path="res://game/tree/portal.tscn" id="6_btk2r"]
+[ext_resource type="PackedScene" uid="uid://c8x2cdjdgsvlo" path="res://worlds/dorian/drone.tscn" id="7_e55yy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mp81g"]
+size = Vector2(125, 123)
+
+[node name="World" type="Node2D" unique_id=507926499]
+script = ExtResource("1_s2lgw")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1512139427]
+position = Vector2(878, 288)
+gravity_scale = 0.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1270795430]
+position = Vector2(0.5, -0.5)
+shape = SubResource("RectangleShape2D_mp81g")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=940526711]
+texture = ExtResource("2_btk2r")
+
+[node name="Player" parent="." unique_id=1075358335 instance=ExtResource("3_e55yy")]
+
+[node name="Enemy" parent="." unique_id=2074598815 instance=ExtResource("4_3thcu")]
+position = Vector2(959, 563)
+
+[node name="ToneGuesser" parent="." unique_id=727518146 instance=ExtResource("5_ekqm1")]
+
+[node name="Portal" parent="." unique_id=282933607 instance=ExtResource("6_btk2r")]
+position = Vector2(1132, 37)
+target_scene = "uid://cj0hfwo75eqbs"
+
+[node name="Drone" parent="." unique_id=109578983 instance=ExtResource("7_e55yy")]
+root_offset = -12

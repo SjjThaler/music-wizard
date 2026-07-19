@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://budys1ynbol8t"]
+
+[ext_resource type="Script" uid="uid://2ke54576wqgn" path="res://game/audio/tone_guesser.gd" id="1_k1c4d"]
+[ext_resource type="AudioStream" uid="uid://npcvb2yens3a" path="res://440 Hz Tone Sound Sine Wave [OnlineSound.net].wav" id="2_k1c4d"]
+
+[node name="ToneGuesser" type="Node2D" unique_id=727518146]
+script = ExtResource("1_k1c4d")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=887392415]
+stream = ExtResource("2_k1c4d")
+bus = &"Pitch"

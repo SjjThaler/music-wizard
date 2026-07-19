@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c8x2cdjdgsvlo"]
+
+[ext_resource type="AudioStream" uid="uid://mn1xb7agkjxx" path="res://sample-3s-96khz.wav" id="1_qumk3"]
+[ext_resource type="Script" uid="uid://cd5tnmqqe5m4f" path="res://worlds/dorian/drone.gd" id="2_3kylt"]
+
+[node name="Drone" type="AudioStreamPlayer" unique_id=109578983]
+stream = ExtResource("1_qumk3")
+autoplay = true
+script = ExtResource("2_3kylt")
