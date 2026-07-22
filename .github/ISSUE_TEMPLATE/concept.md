@@ -1,6 +1,6 @@
 ---
 name: "💡 Concept"
-about: A conceptual draft, exploration or design that goes beyond a mere idea
+about: Ideas that need to be explored for them to turn into concrete design proposals 
 title: "[Concept] "
 labels: concept
 ---
