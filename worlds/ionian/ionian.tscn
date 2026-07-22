@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://budys1ynbol8t" path="res://game/audio/tone_guesser.tscn" id="5_ekqm1"]
 [ext_resource type="PackedScene" uid="uid://dx2tck623krih" path="res://game/tree/portal.tscn" id="6_btk2r"]
 [ext_resource type="PackedScene" uid="uid://c8x2cdjdgsvlo" path="res://worlds/dorian/drone.tscn" id="7_e55yy"]
+[ext_resource type="PackedScene" uid="uid://dsonlwvyeopey" path="res://game/combat/combat.tscn" id="8_3thcu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mp81g"]
 size = Vector2(125, 123)
@@ -38,3 +39,5 @@ target_scene = "uid://cj0hfwo75eqbs"
 
 [node name="Drone" parent="." unique_id=109578983 instance=ExtResource("7_e55yy")]
 root_offset = -12
+
+[node name="Combat" parent="." unique_id=206861212 instance=ExtResource("8_3thcu")]
